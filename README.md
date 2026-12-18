@@ -1,4 +1,4 @@
-# 🚀 Hernán | Full Stack Dev., AI Integrator & Product Specialist
+# 🚀 Hernán | Full Stack Dev, AI Integrator & Product Specialist
 
 Desarrollador enfocado en construir aplicaciones de alto rendimiento, interfaces minimalistas con estética **Glassmorphism**, arquitecturas escalables e **integraciones con IA** para el sector educativo y digital.
 
